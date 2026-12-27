@@ -15,7 +15,6 @@ classifiers = [
   "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dependencies = [
-    "aioboto3>=14.3.0",
     "anthropic>=0.69.0",
     "beautifulsoup4>=4.13.4",
     "boto3>=1.37.3",
